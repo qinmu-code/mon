@@ -1,0 +1,6 @@
+{
+  "name": "M-Money",
+  "description": "Aplikasi web manajemen keuangan pribadi bergaya claymorphism untuk mencatat transaksi, dompet, dana darurat, utang/tagihan, dan laporan keuangan dalam Rupiah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
